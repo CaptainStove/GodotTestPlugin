@@ -6,11 +6,8 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-// TODO: Update value to your plugin's name.
-val pluginName = "GodotAndroidPluginTemplate"
-
-// TODO: Update value to match your plugin's package name.
-val pluginPackageName = "org.godotengine.plugin.android.template"
+val pluginName = "medialistener"
+val pluginPackageName = "com.captainstove.medialistener"
 
 android {
     namespace = pluginPackageName
@@ -42,7 +39,7 @@ android {
 
 dependencies {
     implementation("org.godotengine:godot:4.5.1.stable")
-    // TODO: Additional dependencies should be added to export_plugin.gd as well.
+    // Add remote dependencies to export_plugin.gd as well.
 }
 
 // BUILD TASKS DEFINITION
